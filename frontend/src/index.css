@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sapphire: #0A192F;
+  --color-desertGold: #E19932;
+  --color-parchment: #FDFBF7;
+  --color-slateBlue: #1E293B;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FDFBF7;
+}
+
+.hero-glow {
+  background: radial-gradient(circle at 80% 20%, rgba(225, 153, 50, 0.15) 0%, rgba(253, 251, 247, 0) 50%);
+}
+
+.card-blur {
+  backdrop-filter: blur(16px);
+}
