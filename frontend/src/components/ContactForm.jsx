@@ -13,7 +13,7 @@ export default function ContactForm() {
     
     setLoading(true);
     try {
-      const response = await fetch('https://citymovers-backend.onrender.com/api/contact', {
+   const response = await fetch('https://citymovers-backend.onrender.com/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)
